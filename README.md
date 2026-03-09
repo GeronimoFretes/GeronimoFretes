@@ -19,4 +19,3 @@ Final-year Data Science student at ITBA (Licenciatura - bachelor’s-equivalent)
 
 ## Links
 - LinkedIn: https://linkedin.com/in/geronimo-fretes-18017b245
-- GitHub: https://github.com/GeronimoFretes
